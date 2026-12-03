@@ -114,7 +114,7 @@ His research focuses on autonomous GeoAI agents for geospatial scientific discov
 
 - Website: [rayford295.github.io](https://rayford295.github.io)
 - GitHub: [github.com/rayford295](https://github.com/rayford295)
-- Email: yyang295@tamu.edu
+- Email: yyf990925@gmail.com
 
 ---
 
